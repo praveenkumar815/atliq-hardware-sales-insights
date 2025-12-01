@@ -9,4 +9,4 @@ A data analytics project designed to identify declining market trends and revenu
 * **Power BI:** Built an interactive dashboard to visualize sales trends.
 
 ### Dashboard Preview
-![Dashboard View](dashboard_screenshot.png)
+![Dashboard View](Screenshot%202025-12-01%20124334.png)
